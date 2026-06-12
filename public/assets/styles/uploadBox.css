@@ -1,0 +1,73 @@
+/* PhotoListItem*/
+.box {
+  background-color: #ebebeb;
+  border-radius: 6px;
+  
+}
+
+
+.deleteBtn {
+  color: red;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  font-weight: bold;
+}
+.deleteBtn:hover {
+  transform: scale(1.5);
+  color: red;
+  background: none;
+}
+
+/* PhotoList*/
+.parentContainer {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  grid-gap: 10px;
+  max-width: 95vh;
+  overflow-y: auto;
+}
+
+/* UploadBox */
+.dropZone {
+  border: 2px dashed #ccc;
+  padding: 20px;
+  text-align: center;
+  margin: 20px 20px;
+  cursor: pointer;
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.dropZone.dragOver {
+  border-color: #007bff;
+  background-color: #e9ecef;
+}
+.autoGridLayout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+  height: auto;
+  max-height: 63vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.disVisible {
+  display: none;
+}
+.outerContainer {
+  width: 100%;
+  margin: 1rem auto;
+  border-radius: 6px;
+  background-color: white;
+  padding: 1rem;
+  max-width: 40rem;
+  max-height: 75vh;
+}

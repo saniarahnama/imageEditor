@@ -1,0 +1,314 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background-color: #3f3f3f;
+}
+
+button {
+  margin: 0px 10px;
+  font: inherit;
+  cursor: pointer;
+  border-radius: 6px;
+  background-color: transparent;
+  color: black;
+  border: 1px solid #666768;
+}
+
+button:hover,
+button:active {
+  background-color: #b8bcbf;
+  border-color: #52585b;
+  color: black;
+}
+
+/* App.tsx */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0px;
+}
+
+/* FileNameInput */
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 31px;
+  box-sizing: border-box; 
+}
+
+.photo-name-input {
+  flex-grow: 1;
+  padding: 10px 30px 10px 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 11px;
+  color:#52585b;
+  margin: 0;
+  height: 100%;
+  box-sizing: border-box;
+  border-radius:5px ;
+  -webkit-border-radius:5px ;
+  -moz-border-radius:5px ;
+  -ms-border-radius:5px ;
+  -o-border-radius:5px ;
+  text-align: right;
+  order: 2;
+}
+
+.svg-icon-img {
+  position: absolute;
+  right: 10px; 
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px; 
+  height: 20px; 
+  cursor: pointer;
+  order: 1; 
+}
+
+
+
+
+
+/* Photo.detail */
+.detailDiv {
+  text-align: left;
+  padding: 20px;
+}
+
+.modalMainDiv {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1001;
+}
+
+.modalContent {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1002;
+  border: none;
+  max-width: 50%;
+  max-height: 85vh;
+}
+
+/* EditPhoto */
+.card {
+  text-align: center;
+}
+.btnDiv {
+  display: flex;
+  justify-content: flex-end;
+  padding: 8px 28px;
+}
+
+.imgBox {
+  padding: 10px;
+}
+.imgBox img {
+  max-height: 47vh;
+}
+img {
+  max-width: 50%;
+}
+
+.iconsList {
+  display: flex;
+  justify-content: center;
+}
+
+/* Photoframe */
+.frame {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 7px;
+  padding: 6px;
+  position: relative;
+  background-color: #eaecee;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+}
+.moreOptionsBtn {
+  border: none;
+  width: 30px;
+  height: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  padding: 0;
+  transition: background-color 0.2s ease;
+}
+
+.photoFrame {
+  width: 160px;
+  height: 160px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.photoFrame img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.photoFrame input {
+  position: absolute;
+  bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: calc(100% - 20px);
+  text-align: center;
+  font-size: 11px;
+  color:#52585b ;
+ 
+}
+
+/* EditingItem */
+.editingItem {
+  text-align: center;
+}
+.editingItem img {
+  height: 65px;
+}
+.flipVertical {
+  transform: rotate(90deg) !important;
+  -webkit-transform: rotate(90deg) !important;
+  -moz-transform: rotate(90deg) !important;
+  -ms-transform: rotate(90deg) !important;
+  -o-transform: rotate(90deg) !important;
+}
+/* Menu */
+.menu-dropdown {
+  border: 1px solid #ccc;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1001;
+  position: absolute;
+  min-width: 120px;
+  border-radius: 4px;
+}
+
+.menu-item {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s ease;
+}
+.menu-item:hover {
+  background-color: #f0f0f0;
+}
+/* ScalBar */
+
+.scalBarDiv {
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.scalBarDiv p {
+  min-width: 60px;
+  text-align: center;
+  font-size: 0.9em;
+  color: #333;
+  display: block;
+}
+.margin-0 {
+  margin: 0px;
+}
+.scalBarDiv div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.scalBarDiv button {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2em;
+  transition: background-color 0.2s ease;
+}
+
+.main button:hover {
+  background-color: #e0e0e0;
+}
+
+.progressBarContainer {
+  flex-grow: 1;
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  border: 1px solid #ccc;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: #4caf50;
+  border-radius: 10px;
+  transition: width 0.3s ease-in-out;
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/*ImagCropper*/
+.canvasContainer {
+  text-align: center;
+}
+.canvasContainer canvas {
+  max-width: 155px;
+  border: "1px solid gray";
+}
+.btn {
+  margin-top: "1rem";
+}

@@ -1,0 +1,57 @@
+.uploadFieldContainer {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem auto;
+  border-radius: 6px;
+  background-color: white;
+  padding: 1rem;
+  width: 100%;
+  max-width: 40rem;
+}
+.actionContent {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 1px;
+}
+.photoLayout{
+  margin: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+}
+.dropZone-field {
+  border: 2px dashed #ccc;
+  padding: 15px;
+  text-align: center;
+  margin: 20px auto;
+  cursor: pointer;
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+.field-size {
+  max-width: 500px;
+}
+
+.dropZone-field.dragOver {
+  border-color: #007bff;
+  background-color: #e9ecef;
+}
+.input {
+  
+  display: none;
+}
+.deleteBtn {
+  color: red;
+  border: none;
+  background: none;
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
