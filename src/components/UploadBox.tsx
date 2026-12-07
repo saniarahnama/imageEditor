@@ -10,7 +10,6 @@ import exportImageWithCanvas from "../utils/exportingImageWithCanvas";
 import type { ImageFileInfo } from "../types/types";
 
 const UploadMultyPhotos = () => {
-  
   const dispatch = useAppDispatch();
 
   const multiFiles = useAppSelector((state) => state.filesSlice.multiFiles);
@@ -93,7 +92,6 @@ const UploadMultyPhotos = () => {
     });
   };
 
-  // drag  and drop funcyions
   const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     if (e.target !== e.currentTarget) return;
     if (fileInputRef.current) {
@@ -123,9 +121,7 @@ const UploadMultyPhotos = () => {
 
   return (
     <div className="outerContainer">
-      {multiFiles.length > 0 && (
-        <button onClick={handleDownload}>ذخیره</button>
-      )}
+      {multiFiles.length > 0 && <button onClick={handleDownload}>ذخیره</button>}
 
       <div
         className={` dropZone ${isDragging ? "dragOver" : ""} ${multiFiles.length > 0 ? "autoGridLayout" : ""}`}
